@@ -15,7 +15,7 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=JV-conseil&show_icons=true&theme=slateorange" alt="GitHub Stats" align="right" />
 
-**DevOps • Full Stack Developer • Web App Architect**
+**Tech Lead • Full Stack Developer • DevOps • Web App Architect**
 
 _Python 🐍 Django • PostgreSQL 🐘 JavaScript • Node.js • Azure Cloud ☁️ NLP (Natural Language Processing) • ETL Developer (Extract, Transform, Load)_
 
