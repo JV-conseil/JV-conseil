@@ -12,14 +12,11 @@
 [![Follow JV-conseil on GitHub](https://img.shields.io/github/followers/JV-conseil?label=JV-conseil&style=social)](https://github.com/JV-conseil "Follow JV-conseil on GitHub")
 [![Follow JV-conseil on Bluesky](https://img.shields.io/bluesky/posts/jv-conseil.dev?label=JV-conseil)](https://bsky.app/profile/jv-conseil.dev "Follow JV-conseil on Bluesky")
 
-
 <img src="https://github-readme-stats.vercel.app/api?username=JV-conseil&show_icons=true&theme=slateorange" alt="GitHub Stats" align="right" />
 
 **Tech Lead • Full Stack Developer • DevOps • Web App Architect**
 
 _Python 🐍 Django • PostgreSQL 🐘 JavaScript • Node.js • Azure Cloud ☁️ NLP (Natural Language Processing) • ETL Developer (Extract, Transform, Load)_
-
- 
 
 Greater Paris Metropolitan Region, France 🇫🇷
 
@@ -29,6 +26,9 @@ Greater Paris Metropolitan Region, France 🇫🇷
 
 👨‍💻 **My expertise spans Python** (Django), JavaScript (Node.js), PostgreSQL, and Azure Cloud platforms, alongside strengths in Natural Language Processing (NLP), API development, and ETL processes. I have a solid background in version control systems like Git (GitHub) and specialize in designing, developing, and deploying scalable web applications and robust cloud infrastructure. Collaborating with cross-functional teams on user-centric approach, I deliver innovative solutions tailored to strategic and operational objectives with a focus on excellence, performance, and client satisfaction.
 
+<a href="https://www.jv-conseil.dev" target="_blank" rel="me noopener noreferrer" title="Julien Vieillefont Senior Full Stack Developer and Tech Lead">&#9658;&nbsp;Read more...</a>
+
+<!--
 ⏳ Prior to my current role, **I worked as a Webmaster**, specialized in Apache, MySQL, PHP, and various CMS platforms like Drupal, Joomla!, and WordPress. My skills include front-end development using JavaScript, jQuery, Sass, and CSS, as well as domain and DNS management. I also have extensive experience in digital marketing, including SEO and social media strategies.
 
 🎓 I hold a **Master of Science in Management from HEC Paris School of Management**, a Major in Management and New Technologies from Télécom ParisTech, and additional degrees in Political Science and History from University Paris Nanterre. This interdisciplinary education blends digital engineering, business management, and humanities, enriching my technical and collaborative approach.
@@ -41,7 +41,6 @@ Greater Paris Metropolitan Region, France 🇫🇷
 
 💎 I am dedicated to staying at the forefront of technological advancements and **continuously expanding my skill set** to provide top-tier solutions for my clients. Let's build something extraordinary together!
 
-<!--
 **JV-conseil/JV-conseil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
